@@ -240,15 +240,10 @@
     }
 
     function noAcepto() {
-      // Vibración en celular
       if (navigator.vibrate) {
         navigator.vibrate([300, 100, 300, 100, 500]);
       }
       playAlarm();
-      // Abre YouTube con la búsqueda
-      setTimeout(() => {
-        window.open('https://www.youtube.com/results?search_query=el+gallo+de+sinaloa+chalino+sanchez', '_blank');
-      }, 800);
     }
 
     // Cerrar al hacer click fuera
